@@ -23,7 +23,7 @@ Simple controls: Start/Stop, Speed, Program, a Time knob and one LCD. One press 
 	
 Getting started
 
-Read the report in /docs/Nut_Milk_Maker_User_Guide.pdf first. Its BOM tables give the part names (MM01…, JM01…) used across this repo. Then you'll find CAD/STEP, STL, G-code, firmware, schematics and the BOM in their folders.
+Read the report in /docs/BOM_Assembly_Guide.docx first. Its BOM tables give the part names (MM01…, JM01…) used across this repo. Then you'll find CAD/STEP, STL, G-code, firmware, schematics and the BOM in their folders.
 
 
 
